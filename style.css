@@ -1,0 +1,48 @@
+table{
+
+    width: 400px;
+    border-collapse:collapse;
+
+}
+th, td{
+
+    border: 5px double rgb(235, 7, 7);
+    padding: 10px;
+    text-align: left;
+
+}
+li{
+    display: inline;
+}
+body {
+    background-color: peachpuff;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    background-color:sandybrown ;
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+a {
+    text-decoration: none;
+    color:olive;
+    font-weight: bold;
+}
+img{
+    width: auto;
+    height: 300px;
+    border: 2px rgb(255, 255, 255) solid;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
